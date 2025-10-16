@@ -22,6 +22,16 @@ moreores.mithril_chunk_size_high = 19
 moreores.mithril_chunk_size = 21
 moreores.mithril_chunk_size_deep = 19
 
+-- Zinc
+moreores.zinc_chunk_size_high = 13
+moreores.zinc_chunk_size = 14
+moreores.zinc_chunk_size_deep = 13
+
+-- Lead
+moreores.lead_chunk_size_high = 11
+moreores.lead_chunk_size = 13
+moreores.lead_chunk_size_deep = 11
+
 -- Amount of ore per chunk (higher = bigger ore deposits)
 -- Tin
 moreores.tin_ore_per_chunk_high = 5
@@ -37,6 +47,16 @@ moreores.silver_ore_per_chunk_deep = 4
 moreores.mithril_ore_per_chunk_high = 3
 moreores.mithril_ore_per_chunk = 2
 moreores.mithril_ore_per_chunk_deep = 4
+
+-- Zinc
+moreores.zinc_ore_per_chunk_high = 4
+moreores.zinc_ore_per_chunk = 2
+moreores.zinc_ore_per_chunk_deep = 4
+
+-- Lead
+moreores.lead_ore_per_chunk_high = 4
+moreores.lead_ore_per_chunk = 3
+moreores.lead_ore_per_chunk_deep = 4
 
 -- Clust sizes for ore generation (bigger = ores in ore deposits are less bound together)
 -- Tin
@@ -54,6 +74,15 @@ moreores.mithril_clust_size_high = 3
 moreores.mithril_clust_size = 3
 moreores.mithril_clust_size_deep = 3
 
+-- Zinc
+moreores.zinc_clust_size_high = 3
+moreores.zinc_clust_size = 3
+moreores.zinc_clust_size_deep = 3
+
+-- Lead
+moreores.lead_clust_size_high = 3
+moreores.lead_clust_size = 3
+moreores.lead_clust_size_deep = 3
 
 if minetest.get_modpath("mcl_core") then
 	-- Example adjustments for MineClone2
@@ -72,6 +101,16 @@ if minetest.get_modpath("mcl_core") then
 	moreores.mithril_min_depth_high = -20
 	moreores.mithril_max_depth = -21
 	moreores.mithril_min_depth = -57
+
+	moreores.zinc_max_depth_high = 0
+	moreores.zinc_min_depth_high = -10
+	moreores.zinc_max_depth = -11
+	moreores.zinc_min_depth = -57
+
+	moreores.lead_max_depth_high = 0
+	moreores.lead_min_depth_high = -10
+	moreores.lead_max_depth = -11
+	moreores.lead_min_depth = -57
 else
   -- Maximal and minimal depths of ore generation (Y coordinate, 0 being sea level by default)
   -- Tin
@@ -97,4 +136,20 @@ else
   moreores.mithril_min_depth = -4095          -- For v6 mapgen, -511 fits better
   moreores.mithril_max_depth_deep = -4096     -- For v6 mapgen, -512 fits better
   moreores.mithril_min_depth_deep = -31000
+
+  -- Zinc
+  moreores.zinc_max_depth_high = 31000
+  moreores.zinc_min_depth_high = 1025
+  moreores.zinc_max_depth = -256          -- For v6 mapgen, -256 fits better
+  moreores.zinc_min_depth = -511          -- For v6 mapgen, -511 fits better
+  moreores.zinc_max_depth_deep = -512     -- For v6 mapgen, -512 fits better
+  moreores.zinc_min_depth_deep = -31000
+
+  -- Lead
+  moreores.lead_max_depth_high = 31000
+  moreores.lead_min_depth_high = 1025
+  moreores.lead_max_depth = -64          -- For v6 mapgen, -256 fits better
+  moreores.lead_min_depth = -127          -- For v6 mapgen, -511 fits better
+  moreores.lead_max_depth_deep = -128     -- For v6 mapgen, -512 fits better
+  moreores.lead_min_depth_deep = -31000
 end

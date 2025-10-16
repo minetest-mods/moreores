@@ -485,6 +485,70 @@ local oredefs = {
 			_mcl_silk_touch_drop = true,
 			groups = {pickaxey = 5}
 		},
+	},
+	zinc = {
+		description = "Zinc",
+		makes = {ore = true, block = true, lump = true, ingot = true, chest = false},
+		oredef_high= {
+			clust_scarcity = moreores.zinc_chunk_size_high ^ 3,
+			clust_num_ores = moreores.zinc_ore_per_chunk_high,
+			clust_size = moreores.zinc_clust_size_high,
+			y_min = moreores.zinc_min_depth_high,
+			y_max = moreores.zinc_max_depth_high,
+		},
+		oredef = {
+			clust_scarcity = moreores.zinc_chunk_size ^ 3,
+			clust_num_ores = moreores.zinc_ore_per_chunk,
+			clust_size = moreores.zinc_clust_size,
+			y_min = moreores.zinc_min_depth,
+			y_max = moreores.zinc_max_depth,
+		},
+		oredef_deep = {
+			clust_scarcity = moreores.zinc_chunk_size_deep ^ 3,
+			clust_num_ores = moreores.zinc_ore_per_chunk_deep,
+			clust_size = moreores.zinc_clust_size_deep,
+			y_min = moreores.zinc_min_depth_deep,
+			y_max = moreores.zinc_max_depth_deep,
+		},
+		tools = {},
+		extra_node_def = {
+			_mcl_blast_resistance =  3,
+			_mcl_hardness =  3,
+			_mcl_silk_touch_drop = true,
+			groups = {pickaxey = 3}
+		}
+	},
+	lead = {
+		description = "Lead",
+		makes = {ore = true, block = true, lump = true, ingot = true, chest = false},
+		oredef_high= {
+			clust_scarcity = moreores.lead_chunk_size_high ^ 3,
+			clust_num_ores = moreores.lead_ore_per_chunk_high,
+			clust_size = moreores.lead_clust_size_high,
+			y_min = moreores.lead_min_depth_high,
+			y_max = moreores.lead_max_depth_high,
+		},
+		oredef = {
+			clust_scarcity = moreores.lead_chunk_size ^ 3,
+			clust_num_ores = moreores.lead_ore_per_chunk,
+			clust_size = moreores.lead_clust_size,
+			y_min = moreores.lead_min_depth,
+			y_max = moreores.lead_max_depth,
+		},
+		oredef_deep = {
+			clust_scarcity = moreores.lead_chunk_size_deep ^ 3,
+			clust_num_ores = moreores.lead_ore_per_chunk_deep,
+			clust_size = moreores.lead_clust_size_deep,
+			y_min = moreores.lead_min_depth_deep,
+			y_max = moreores.lead_max_depth_deep,
+		},
+		tools = {},
+		extra_node_def = {
+			_mcl_blast_resistance =  3,
+			_mcl_hardness =  2,
+			_mcl_silk_touch_drop = true,
+			groups = {pickaxey = 2}
+		}
 	}
 }
 
